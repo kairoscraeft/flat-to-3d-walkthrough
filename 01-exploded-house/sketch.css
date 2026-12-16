@@ -356,3 +356,5 @@ body.phone #legend {
 body.phone .lab.tag { display: none; }
 
 
+
+nav #nav:empty { display: none; }
