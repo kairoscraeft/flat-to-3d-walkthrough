@@ -522,7 +522,7 @@ function renderHud() {
             <span class="brand-badge">KAIROS CRAEFT</span>
             <span class="dwg-tag">DWG 08-101 · REV C</span>
           </div>
-          <h1>Your programme,<br><em>made visible.</em></h1>
+          <h1>Your<br><em>programme.</em></h1>
           <div class="meta mono">
             <span><b>FENWICK LANE</b></span>
             <span>START MON 1 MAR 2027</span>
@@ -552,7 +552,7 @@ function renderHud() {
             <span class="brand-badge">KAIROS CRAEFT</span>
             <span class="dwg-tag">DWG 08-101 · REV C</span>
           </div>
-          <h1>Your programme, <em>made visible.</em></h1>
+          <h1>Your <em>programme.</em></h1>
           <div class="meta mono">
             <span><b>FENWICK LANE</b></span>
             <span>START 1 MAR 2027</span>
