@@ -9,7 +9,7 @@
 <meta property="og:url" content="https://kairoscraeft.github.io/flat-to-3d-walkthrough/">
 <meta property="og:title" content="Kairos Craeft · Drawings that turn into buildings">
 <meta property="og:description" content="Scroll an architectural drawing into a 3D walkthrough. Seven design studies.">
-<meta property="og:image" content="https://kairoscraeft.github.io/flat-to-3d-walkthrough/preview.jpg">
+<meta property="og:image" content="https://kairoscraeft.github.io/flat-to-3d-walkthrough/preview.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -335,6 +335,7 @@
     border-top: 1px solid var(--line);
   }
 
+  .sheet-shot { display: block; width: 100%; height: auto; border: 1px solid var(--line); cursor: pointer; }
   /* minimal bar */
   .brand-cell, .num-strip, .demo-btn { border: 0; }
   .brand-cell .idx { color: var(--mute); font-weight: 500; margin-left: 6px; }
@@ -526,7 +527,7 @@ DEMOS.forEach((d, idx) => {
   top.innerHTML = `<span class="num">${d.id}</span><span>${d.code}</span>`;
 
   const h3 = document.createElement('h3');
-  h3.textContent = `${d.id} · ${d.title}`;
+  h3.textContent = d.title;
   h3.addEventListener('click', () => {
     selectDemo(idx, 0);
     setMatrixOpen(false);
@@ -550,7 +551,14 @@ DEMOS.forEach((d, idx) => {
     vars.appendChild(vp);
   });
 
-  card.append(top, h3, p, vars);
+  const shot = document.createElement('img');
+  shot.className = 'sheet-shot';
+  shot.src = `thumbs/${d.id}.jpg`;
+  shot.alt = `Preview of ${d.title}`;
+  shot.width = 800; shot.height = 500;
+  shot.addEventListener('click', () => h3.click());
+
+  card.append(shot, top, h3, p, vars);
   matrixGrid.appendChild(card);
 });
 
