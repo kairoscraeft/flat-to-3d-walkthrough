@@ -396,9 +396,13 @@
     border-top: 1px solid var(--line);
   }
 
+  @media (max-width: 1100px) {
+    .kc { display: none; }
+  }
+
   @media (max-width: 900px) {
-    .kc, .brand-cell span:not(.dot) + span { display: none; }
-    .num-strip { min-width: 0; }
+    .brand-cell .dot + span, #open-new, #hide-bar-btn { display: none; }
+    .num-strip { min-width: 0; flex: 1; }
     .active-meta { display: none; }
     #matrix-drawer { padding: 18px 16px 36px; }
   }
