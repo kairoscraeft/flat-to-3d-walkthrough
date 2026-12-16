@@ -73,12 +73,12 @@ run(S, {
     h.setGardenDoor(smooth(span(p, 575, 665)));
   },
   beats: [
-    { from: 72, to: 128, html: '<span class="n">01 &nbsp;·&nbsp; Relief</span><p>The porch sits a metre back. The balcony stands 900 mm out. The drawing already said so.</p>' },
+    { from: 72, to: 128, html: '<span class="n">01 &nbsp;·&nbsp; Relief</span><p>The porch sits a metre back and the balcony stands 900 mm out. Your client can now see it.</p>' },
     { from: 140, to: 222, html: '<span class="n">02 &nbsp;·&nbsp; The sun</span><p>Every shadow on the sheet was cast at 45 degrees. So is <em>this</em> sun.</p>' },
     { from: 236, to: 304, html: '<span class="n">03 &nbsp;·&nbsp; 16:40, late October</span><p>Then it moves, and the shadows move with it.</p>' },
     { from: 332, to: 438, html: '<span class="n">04 &nbsp;·&nbsp; The threshold</span><p>Three stone steps up. The fluted oak door swings inward into the <em>entrance hall.</em></p>' },
     { from: 462, to: 568, html: '<span class="n">05 &nbsp;·&nbsp; Reception parlour</span><p>Afternoon sun comes through the three-pane street window onto wide oak boards and floor-to-ceiling <em>bookcases.</em></p><div class="row"><div><span>Level</span>+0.45 m</div><div><span>Ceiling</span>3.00 m oak</div><div><span>Joinery</span>European oak</div></div>' },
     { from: 584, to: 672, html: '<span class="n">06 &nbsp;·&nbsp; Kitchen &amp; dining atrium</span><p>The ceiling opens to 6.4 metres under a glazed rooflight lantern above the <em>travertine island.</em></p><div class="row"><div><span>Atrium</span>6.40 m high</div><div><span>Island</span>Honed stone</div><div><span>Glazing</span>Crittall steel</div></div>' },
-    { from: 686, to: 790, html: '<span class="n">07 &nbsp;·&nbsp; No. 7 Albion Row</span><p>Steel doors fold back to a walled Yorkstone courtyard and a multi-stem tree at the <em>rear.</em></p><div class="row"><div><span>Plot</span>6.0 × 17.8 m</div><div><span>Floor area</span>186 m²</div><div><span>Status</span>For sale</div></div><a class="pill solid" href="#">Book a viewing</a>' },
+    { from: 686, to: 790, html: '<span class="n">07 &nbsp;·&nbsp; No. 7 Albion Row</span><p>Steel doors fold back to a walled Yorkstone courtyard and a multi-stem tree at the <em>rear.</em></p><div class="row"><div><span>Plot</span>6.0 × 17.8 m</div><div><span>Floor area</span>186 m²</div><div><span>Status</span>Sample</div></div><a class="pill solid" href="mailto:fred@kairoscraeft.com?subject=A%203D%20walkthrough%20for%20our%20practice">Email us about yours</a>' },
   ],
 });

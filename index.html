@@ -59,10 +59,6 @@
     transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  body.bar-collapsed #master-bar {
-    transform: translateY(-100%);
-  }
-
   .brand-cell {
     display: flex;
     align-items: center;
@@ -159,45 +155,6 @@
     background: var(--accent);
   }
 
-  /* Active Demo Title + Sub-variants */
-  .active-meta {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    padding: 0 14px;
-    height: 100%;
-    min-width: 0;
-    flex: 1;
-    overflow-x: auto;
-    scrollbar-width: none;
-  }
-  .active-meta::-webkit-scrollbar { display: none; }
-
-  .active-title {
-    display: flex;
-    align-items: baseline;
-    gap: 8px;
-    white-space: nowrap;
-  }
-  .active-title .code {
-    font: 600 10px/1 var(--mono);
-    color: var(--accent);
-    letter-spacing: 0.1em;
-  }
-  .active-title .name {
-    font: 700 13px/1 var(--sans);
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
-  }
-
-  .variant-group {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    margin-left: 6px;
-    padding-left: 10px;
-    border-left: 1px solid var(--line);
-  }
   .var-pill {
     appearance: none;
     border: 1px solid var(--line-strong);
@@ -255,28 +212,6 @@
     color: #fff;
   }
 
-  /* Floating tab when bar is hidden */
-  #show-bar-tab {
-    position: fixed;
-    top: 0;
-    left: 50%;
-    transform: translate(-50%, -100%);
-    z-index: 1001;
-    background: var(--panel);
-    color: var(--ink);
-    border: 1px solid var(--line-strong);
-    border-top: 0;
-    padding: 5px 12px;
-    font: 600 10px/1 var(--mono);
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    cursor: pointer;
-    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  body.bar-collapsed #show-bar-tab {
-    transform: translate(-50%, 0);
-  }
-
   /* ── STAGE IFRAME ── */
   #stage-wrap {
     position: fixed;
@@ -287,10 +222,6 @@
     background: var(--paper);
     transition: top 0.22s cubic-bezier(0.22, 1, 0.36, 1);
   }
-  body.bar-collapsed #stage-wrap {
-    top: 0;
-  }
-
   #stage {
     width: 100%;
     height: 100%;
@@ -404,10 +335,17 @@
     border-top: 1px solid var(--line);
   }
 
+  /* minimal bar */
+  .brand-cell, .num-strip, .demo-btn { border: 0; }
+  .brand-cell .idx { color: var(--mute); font-weight: 500; margin-left: 6px; }
+  .num-strip { margin: 0 auto; }
+  .demo-btn .lbl { display: none; }
+  .demo-btn.active { background: transparent; color: var(--ink); }
+  .demo-btn:not(.active) .n { opacity: 0.45; }
+  .act-btn.contact { border: 0; color: var(--accent); padding: 0 16px; }
   @media (max-width: 900px) {
-    .brand-cell .idx, #open-new, #hide-bar-btn { display: none; }
-    .num-strip { min-width: 0; flex: 1; }
-    .active-meta { display: none; }
+    .brand-cell .idx { display: none; }
+    .num-strip { flex: 1; min-width: 0; margin: 0; }
     #matrix-drawer { padding: 18px 16px 36px; }
   }
 </style>
@@ -415,42 +353,22 @@
 <body>
 
 <header id="master-bar">
-  <button class="brand-cell" id="toggle-matrix" title="Show all seven techniques">
-    <span class="dot"></span>
-    <span>KAIROS CRAEFT // 07</span>
-    <span class="idx" style="color:var(--mute)">[INDEX]</span>
+  <button class="brand-cell" id="toggle-matrix" title="Show all seven designs">
+    <span class="dot"></span><span>Kairos Craeft</span><span class="idx">All designs</span>
   </button>
-
-  <nav class="num-strip" id="num-strip" aria-label="Techniques 01 to 07"></nav>
-
-  <div class="active-meta">
-    <div class="active-title">
-      <span class="code" id="cur-code">PURLIN // AXO-01</span>
-      <span class="name" id="cur-name">Exploded House</span>
-    </div>
-    <div class="variant-group" id="cur-variants"></div>
-  </div>
-
-  <div class="bar-actions">
-    <a class="act-btn on" href="mailto:fred@kairoscraeft.com?subject=A%203D%20walkthrough%20for%20our%20practice" title="Email fred@kairoscraeft.com">Contact</a>
-    <button class="act-btn" id="prev-btn" title="Previous Demo">←</button>
-    <button class="act-btn" id="next-btn" title="Next Demo">→</button>
-    <a class="act-btn" id="open-new" href="#" target="_blank" rel="noopener" title="Open current demo in a standalone tab">OPEN ↗</a>
-    <button class="act-btn" id="hide-bar-btn" title="Collapse top switcher bar for full-bleed view">▴ BAR</button>
-  </div>
+  <nav class="num-strip" id="num-strip" aria-label="Designs 01 to 07"></nav>
+  <a class="act-btn contact" href="mailto:fred@kairoscraeft.com?subject=A%203D%20walkthrough%20for%20our%20practice">Contact</a>
 </header>
-
-<button id="show-bar-tab" title="Show switcher bar">▾ FLAT TO 3D // 07</button>
 
 <div id="matrix-drawer">
   <div class="matrix-head">
     <div>
-      <h2>FLAT TO 3D // SEVEN TECHNIQUES [01 TO 07]</h2>
-      <p>Pick a technique or one of its takes. Each one runs live in your browser. Best on a laptop.</p>
-      <p>Design studies by Kairos Craeft, with made-up studios and houses. Want one for your practice? <a style="color:inherit" href="mailto:fred@kairoscraeft.com">fred@kairoscraeft.com</a></p>
+      <h2>Seven ways to show a client your design</h2>
+      <p>Each one turns a drawing you already make into a building your client can scroll through. Best on a laptop.</p>
+      <p>These are sample projects. Want one with your own? <a style="color:inherit" href="mailto:fred@kairoscraeft.com">fred@kairoscraeft.com</a></p>
     </div>
     <div style="display:flex; gap:10px;">
-      <button class="act-btn on" id="close-matrix" style="padding:8px 14px;">CLOSE SCHEDULE ✕</button>
+      <button class="act-btn on" id="close-matrix" style="padding:8px 14px;">Close ✕</button>
     </div>
   </div>
   <div class="matrix-grid" id="matrix-grid"></div>
@@ -464,9 +382,9 @@
 const DEMOS = [
   {
     "id": "01",
-    "code": "PURLIN // AXO-01",
+    "code": "Axonometric",
     "title": "Exploded House",
-    "desc": "An exploded axo lands layer by layer in building order. Then the lens widens to eye level and you walk inside.",
+    "desc": "Show how the building goes together, layer by layer, then take your client inside.",
     "variants": [
       {
         "label": "A · The Board",
@@ -484,9 +402,9 @@ const DEMOS = [
   },
   {
     "id": "02",
-    "code": "COTA // SWP-02",
+    "code": "Section",
     "title": "Section Sweep",
-    "desc": "A section drawing opens into depth. A scan turns the ink into material and the drawn sun angles into real sunbeams, then you walk in through the cut.",
+    "desc": "Open a section into real rooms and show your client where the sun reaches.",
     "variants": [
       {
         "label": "Demo",
@@ -496,9 +414,9 @@ const DEMOS = [
   },
   {
     "id": "03",
-    "code": "POCHÉ // SEC-03",
+    "code": "Split levels",
     "title": "Open Section",
-    "desc": "A flat section plots itself. Then the lens opens while the cut keeps its size, and the camera visits each floor from the cut.",
+    "desc": "For sloping sites and split levels that a plan cannot explain.",
     "variants": [
       {
         "label": "A · Open the lens",
@@ -512,9 +430,9 @@ const DEMOS = [
   },
   {
     "id": "04",
-    "code": "SEQUENCE // A-901",
+    "code": "Sequence",
     "title": "Build Time-Lapse",
-    "desc": "Six drawings of one house, stage by stage. Dive into the first one and walk the site while it goes up, week by week, until handover.",
+    "desc": "Walk a nervous client through construction, stage by stage.",
     "variants": [
       {
         "label": "Demo",
@@ -524,9 +442,9 @@ const DEMOS = [
   },
   {
     "id": "05",
-    "code": "PURLIN // CPM-05",
+    "code": "Programme",
     "title": "Schedule Build",
-    "desc": "Scroll the construction programme and the house builds itself bar by bar, crane and all. Then the front door opens and you walk in.",
+    "desc": "Tie your programme to what will be standing each week.",
     "variants": [
       {
         "label": "A · The Programme",
@@ -544,9 +462,9 @@ const DEMOS = [
   },
   {
     "id": "06",
-    "code": "ATELIER 1:100 // MDL-06",
+    "code": "Card model",
     "title": "Card Model",
-    "desc": "A white card model on a desk at night. Dive down to the scale figure and the card turns into the real house, with the desk lamp as its sun.",
+    "desc": "Present an early concept with the feel of your own studio model.",
     "variants": [
       {
         "label": "Demo",
@@ -556,9 +474,9 @@ const DEMOS = [
   },
   {
     "id": "07",
-    "code": "ALBION ROW // ELV-07",
+    "code": "Elevation",
     "title": "Sunlit Elevation",
-    "desc": "A front elevation whose hatching is the real shadow. A sweep turns it into brick, the sun moves, the door opens and you walk in.",
+    "desc": "Put the street face first, for townhouses, refits and planning talks.",
     "variants": [
       {
         "label": "A · One Door",
@@ -577,10 +495,6 @@ const DEMOS = [
 ];
 
 const numStrip = document.getElementById('num-strip');
-const curCode = document.getElementById('cur-code');
-const curName = document.getElementById('cur-name');
-const curVariants = document.getElementById('cur-variants');
-const openNew = document.getElementById('open-new');
 const stage = document.getElementById('stage');
 const matrixDrawer = document.getElementById('matrix-drawer');
 const matrixGrid = document.getElementById('matrix-grid');
@@ -609,7 +523,7 @@ DEMOS.forEach((d, idx) => {
 
   const top = document.createElement('div');
   top.className = 'sheet-card-top';
-  top.innerHTML = `<span class="num">SHEET ${d.id}</span><span>${d.code}</span>`;
+  top.innerHTML = `<span class="num">${d.id}</span><span>${d.code}</span>`;
 
   const h3 = document.createElement('h3');
   h3.textContent = `${d.id} · ${d.title}`;
@@ -662,18 +576,6 @@ function selectDemo(idx, vIdx = 0, pushHash = true) {
     b.classList.toggle('active', i === activeIdx);
   });
 
-  // Update active title + variant pills
-  curCode.textContent = demo.code;
-  curName.textContent = demo.title;
-  curVariants.innerHTML = '';
-  demo.variants.forEach((v, i) => {
-    const pill = document.createElement('button');
-    pill.className = 'var-pill' + (i === activeVarIdx ? ' active' : '');
-    pill.textContent = v.label;
-    pill.addEventListener('click', () => selectDemo(activeIdx, i));
-    curVariants.appendChild(pill);
-  });
-
   // Update matrix cards
   document.querySelectorAll('.sheet-card').forEach((c, i) => {
     c.classList.toggle('active', i === activeIdx);
@@ -682,8 +584,6 @@ function selectDemo(idx, vIdx = 0, pushHash = true) {
     const match = Number(p.dataset.idx) === activeIdx && Number(p.dataset.vidx) === activeVarIdx;
     p.classList.toggle('active', match);
   });
-
-  openNew.href = encodedUrl;
 
   if (pushHash) {
     const hash = activeVarIdx > 0 ? `#${demo.id}:${activeVarIdx}` : `#${demo.id}`;
@@ -701,16 +601,6 @@ function selectDemo(idx, vIdx = 0, pushHash = true) {
 
 stage.addEventListener('load', () => {
   try { stage.contentWindow.focus(); } catch {}
-});
-
-document.getElementById('prev-btn').addEventListener('click', () => selectDemo(activeIdx - 1, 0));
-document.getElementById('next-btn').addEventListener('click', () => selectDemo(activeIdx + 1, 0));
-
-document.getElementById('hide-bar-btn').addEventListener('click', () => {
-  document.body.classList.add('bar-collapsed');
-});
-document.getElementById('show-bar-tab').addEventListener('click', () => {
-  document.body.classList.remove('bar-collapsed');
 });
 
 function parseHash() {

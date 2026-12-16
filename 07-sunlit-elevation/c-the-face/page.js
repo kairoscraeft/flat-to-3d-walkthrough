@@ -60,6 +60,6 @@ run(S, {
     { from: 116, to: 202, html: '<span class="n">02 &nbsp;·&nbsp; The same sun</span><p>Cast at 45 degrees on paper. Cast at 45 degrees on the wall.</p>' },
     { from: 214, to: 298, html: '<span class="n">03 &nbsp;·&nbsp; Low sun</span><p>Head on, the wall reads flat. When the light rakes, <em>the diaper comes out.</em></p>' },
     { from: 315, to: 410, html: '<span class="n">04 &nbsp;·&nbsp; KC-06 Diaper</span><p>Burnt headers in a buff stretcher bond, 60 mm proud of the face.</p><div class="row"><div><span>Header</span>215 × 102 × 65</div><div><span>Proud</span>60 mm</div><div><span>Lattice</span>1.35 × 0.9 m</div></div>' },
-    { from: 430, to: 570, html: '<span class="n">05 &nbsp;·&nbsp; Into the reveal</span><p>The bond turns into the deep porch reveal and opens into the sunlit <em>oak hallway.</em></p><div class="row"><div><span>Bond</span>Flemish diaper</div><div><span>Mortar</span>10 mm lime</div><div><span>Sample</span>3-brick box</div></div><a class="pill solid" href="#">Order a sample panel</a>' },
+    { from: 430, to: 570, html: '<span class="n">05 &nbsp;·&nbsp; Into the reveal</span><p>The bond turns into the deep porch reveal and opens into the sunlit <em>oak hallway.</em></p><div class="row"><div><span>Bond</span>Flemish diaper</div><div><span>Mortar</span>10 mm lime</div><div><span>Sample</span>3-brick box</div></div><a class="pill solid" href="mailto:fred@kairoscraeft.com?subject=A%203D%20walkthrough%20for%20our%20practice">Email us about yours</a>' },
   ],
 });

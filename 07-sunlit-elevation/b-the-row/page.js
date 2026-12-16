@@ -74,11 +74,11 @@ run(S, {
     plot4.setGardenDoor(smooth(span(p, 565, 640)));
   },
   beats: [
-    { from: 62, to: 122, html: '<span class="n">01 &nbsp;·&nbsp; Albion Row</span><p>Six brick houses, each with a zinc roof room. Drawn at 1:100.</p>' },
+    { from: 62, to: 122, html: '<span class="n">01 &nbsp;·&nbsp; Albion Row</span><p>Six brick houses from one elevation. Useful for showing a scheme in its street.</p>' },
     { from: 128, to: 252, html: '<span class="n">02 &nbsp;·&nbsp; One sun</span><p>The drawing\'s shadows were cast at 45 degrees. The sun comes in at the same angle, <em>one house at a time.</em></p>' },
-    { from: 268, to: 350, html: '<span class="n">03 &nbsp;·&nbsp; Plot 04</span><p>Three bedrooms and a garden to the south. Outlined in <em>orange.</em></p><div class="row"><div><span>Bedrooms</span>3</div><div><span>Floor area</span>142 m²</div><div><span>Status</span>Available</div></div>' },
+    { from: 268, to: 350, html: '<span class="n">03 &nbsp;·&nbsp; Plot 04</span><p>Three bedrooms and a garden to the south. Outlined in <em>orange.</em></p><div class="row"><div><span>Bedrooms</span>3</div><div><span>Floor area</span>142 m²</div><div><span>Status</span>Sample</div></div>' },
     { from: 368, to: 465, html: '<span class="n">04 &nbsp;·&nbsp; Open door</span><p>Plot 04 is the show house. Step up three stones and through the <em>oak door.</em></p>' },
     { from: 482, to: 575, html: '<span class="n">05 &nbsp;·&nbsp; Inside Plot 04</span><p>Wide oak boards, floor-to-ceiling library joinery and a limestone hearth in the <em>front parlour.</em></p>' },
-    { from: 588, to: 690, html: '<span class="n">06 &nbsp;·&nbsp; South garden atrium</span><p>Double-height kitchen and dining room opening onto the walled courtyard.</p><div class="row"><div><span>Plot</span>04 of 06</div><div><span>Garden</span>South-facing</div><div><span>Status</span>Available</div></div><a class="pill solid" href="#">Reserve plot 04</a>' },
+    { from: 588, to: 690, html: '<span class="n">06 &nbsp;·&nbsp; South garden atrium</span><p>Double-height kitchen and dining room opening onto the walled courtyard.</p><div class="row"><div><span>Plot</span>04 of 06</div><div><span>Garden</span>South-facing</div><div><span>Status</span>Sample</div></div><a class="pill solid" href="mailto:fred@kairoscraeft.com?subject=A%203D%20walkthrough%20for%20our%20practice">Email us about yours</a>' },
   ],
 });

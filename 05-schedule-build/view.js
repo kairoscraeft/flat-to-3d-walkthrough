@@ -519,10 +519,10 @@ function renderHud() {
         ${renderCadBar()}
         <div class="prog full">
           <div class="top mono">
-            <span class="brand-badge">PURLIN</span>
+            <span class="brand-badge">KAIROS CRAEFT</span>
             <span class="dwg-tag">DWG 08-101 · REV C</span>
           </div>
-          <h1>Your house in<br><em>14 weeks.</em></h1>
+          <h1>Your programme,<br><em>made visible.</em></h1>
           <div class="meta mono">
             <span><b>FENWICK LANE</b></span>
             <span>START MON 1 MAR 2027</span>
@@ -531,7 +531,7 @@ function renderHud() {
           </div>
           <div class="chart"></div>
           <div class="foot">
-            <div class="hint mono"><i></i>Every bar is a part of the house. Scroll or drag the schedule to build it.</div>
+            <div class="hint mono"><i></i>Show a client what each bar means. Scroll or drag the schedule to build it.</div>
             <div class="note mono">TIMBER PORTAL · 142 M² · 3 BED<span class="spec-line">CPM BASELINE // 70 WORKING DAYS</span></div>
           </div>
         </div>`;
@@ -549,10 +549,10 @@ function renderHud() {
         ${renderCadBar()}
         <div class="prog-hero ${isInside ? 'inside-dim' : ''}">
           <div class="top-row mono">
-            <span class="brand-badge">PURLIN</span>
+            <span class="brand-badge">KAIROS CRAEFT</span>
             <span class="dwg-tag">DWG 08-101 · REV C</span>
           </div>
-          <h1>Your house in <em>14 weeks.</em></h1>
+          <h1>Your programme, <em>made visible.</em></h1>
           <div class="meta mono">
             <span><b>FENWICK LANE</b></span>
             <span>START 1 MAR 2027</span>
@@ -584,7 +584,7 @@ function renderHud() {
       ${renderCadHudBrackets()}
       ${renderCadBar()}
       <div class="corner tl">
-        <span class="brand-badge">PURLIN</span>
+        <span class="brand-badge">KAIROS CRAEFT</span>
       </div>
       <div class="corner tr mono" style="color:var(--ink-2)">
         <b style="color:var(--ink)">DWG 08-101</b> · Foundation plan &amp; programme · Scale 1:1
@@ -603,7 +603,7 @@ function renderHud() {
       <div class="cam ${inside ? 'inside' : ''}">
         ${inside ? '' : '<div class="frame"></div>'}
         <div class="corner tl" style="top:28px;left:32px;padding:0;border:0;background:transparent">
-          <span class="brand-badge">${inside ? 'PURLIN' : 'CAM 02'}</span>
+          <span class="brand-badge">${inside ? 'KAIROS CRAEFT' : 'CAM 02'}</span>
         </div>
         <div class="corner tr stamp" style="top:28px;right:32px">${fmtDay(day).toUpperCase()} 2027 · ${pad2(hh)}:${pad2(mm)}</div>
         <div class="band">
@@ -716,7 +716,7 @@ function ensureSheetBase() {
   rectL(tb.x0, tb.z0, tb.x1, tb.z1, 4);
   line([[tb.x0, tb.z0 + 2.0], [tb.x1, tb.z0 + 2.0]], 2);
   line([[tb.x0, tb.z0 + 4.4], [tb.x1, tb.z0 + 4.4]], 2);
-  text('PURLIN', tb.x0 + 0.4, tb.z0 + 1.35, 0.9, { font: "'Chakra Petch'", weight: 700, ls: 0.12 });
+  text('KAIROS CRAEFT', tb.x0 + 0.4, tb.z0 + 1.35, 0.55, { font: "'Chakra Petch'", weight: 700, ls: 0.12 });
   text('HOUSE AT FENWICK LANE', tb.x0 + 0.4, tb.z0 + 2.75, 0.34, { weight: 600 });
   text('FOUNDATION PLAN AND PROGRAMME', tb.x0 + 0.4, tb.z0 + 3.35, 0.3);
   text('TIMBER FRAME · 142 M² · 3 BED', tb.x0 + 0.4, tb.z0 + 3.9, 0.3);
