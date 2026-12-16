@@ -361,11 +361,11 @@ export async function build(labels) {
   keys[4].easeFn = t => ease(t);
 
   const STOPS = [
-    { id: 'porch', a: 0.53, b: 0.66, lv: 'STAGE 00 // SITE ASSEMBLY COMPLETE', t: 'CLOSED ON SITE · DAY NINE', m: 'Six layers  ·  one crane day  ·  no wet trades' },
-    { id: 'dining', a: 0.67, b: 0.75, lv: 'STOP 01 // EAST THRESHOLD · +0.33M', t: 'THE DINING TABLE', m: 'Glazed east gable  ·  oak trestle table  ·  spun pendants' },
-    { id: 'living', a: 0.76, b: 0.84, lv: 'STOP 02 // LIVING & HEARTH · +0.33M', t: 'KITCHEN & LOUNGE', m: 'South window light  ·  linen sofa  ·  cast-iron wood stove' },
-    { id: 'loft', a: 0.85, b: 0.93, lv: 'STOP 03 // MEZZANINE LOFT · +3.20M', t: 'THE OAK LOFT', m: 'Platform bed  ·  west oculus window  ·  timber ladder' },
-    { id: 'ridge', a: 0.94, b: 1.01, lv: 'STOP 04 // CATHEDRAL VOLUME · 96 M²', t: 'THE LONG ROOM', m: '6.6 × 9.4 m  ·  ridge +6.34 m  ·  CLT, larch & zinc' },
+    { id: 'porch', a: 0.53, b: 0.66, lv: 'STAGE 00 // ASSEMBLY COMPLETE', t: 'YOUR CLIENT SEES IT WHOLE', m: 'Structure, glazing and cladding  ·  in the order you explain them' },
+    { id: 'dining', a: 0.67, b: 0.75, lv: 'STOP 01 // EAST THRESHOLD · +0.33M', t: 'THEN THEY STEP INSIDE', m: 'A feel for scale and light before anything is built' },
+    { id: 'living', a: 0.76, b: 0.84, lv: 'STOP 02 // LIVING & HEARTH · +0.33M', t: 'ROOMS THEY UNDERSTAND', m: 'Easier to picture than a plan or a section' },
+    { id: 'loft', a: 0.85, b: 0.93, lv: 'STOP 03 // MEZZANINE LOFT · +3.20M', t: 'EVERY LEVEL, EXPLAINED', m: 'Show how the spaces connect, up as well as across' },
+    { id: 'ridge', a: 0.94, b: 1.01, lv: 'STOP 04 // CATHEDRAL VOLUME · 96 M²', t: 'YOUR PROJECT, ONE LINK', m: 'Want this for a client?  ·  fred@kairoscraeft.com' },
   ];
 
   function update(p) {
@@ -456,13 +456,13 @@ export async function build(labels) {
     chrome: {
       title: 'A · The Board',
       dwg: 'AXO.04',
-      brand: 'Purlin', brandSub: 'Timber houses',
-      nav: 'Houses     Workshop     Journal', cta: 'Start a house',
-      kicker: 'Axonometric · Sheet A-04 · 1:100',
+      brand: 'Kairos Craeft', brandSub: 'For architects',
+      nav: '', cta: 'Email us', href: 'mailto:fred@kairoscraeft.com?subject=A%203D%20walkthrough%20for%20our%20practice',
+      kicker: 'For architecture practices · Sheet A-04',
       loader: 'Plotting sheet A-04',
-      h1: 'How a house<br>goes <em>together.</em>',
-      lede: 'Six layers, made in our workshop and closed on site in nine days. Scroll to assemble the house, then walk inside through the Long Room and up to the oak loft.',
-      spec: [['House', 'The Long Room'], ['Area', '96 m² + Loft'], ['Frame', 'CLT, larch, zinc']],
+      h1: 'Your drawing,<br>made <em>clear.</em>',
+      lede: 'Your client scrolls, the building assembles layer by layer, then they walk inside. One link, no app, no headset.',
+      spec: [['For', 'Architects and clients'], ['From', 'Your drawings'], ['As', 'A link or web embed']],
       hint: 'Scroll to build it',
     },
   };

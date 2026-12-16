@@ -25,7 +25,7 @@ document.querySelectorAll('#dirSwitch a').forEach(a => {
   a.classList.toggle('active', a.dataset.dir === DIR);
 });
 $('brand').textContent = C.brand; $('brandSub').textContent = C.brandSub;
-$('nav').textContent = C.nav; $('cta').textContent = C.cta;
+$('nav').textContent = C.nav; $('cta').textContent = C.cta; if (C.href) $('cta').href = C.href;
 $('kicker').textContent = C.kicker; $('lede').textContent = C.lede;
 $('h1').innerHTML = C.h1.split('<br>').map(l => `<span class="ln"><span>${l}</span></span>`).join('');
 $('spec').innerHTML = (C.spec || []).map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
