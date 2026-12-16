@@ -417,7 +417,7 @@
 <header id="master-bar">
   <button class="brand-cell" id="toggle-matrix" title="Show all seven techniques">
     <span class="dot"></span>
-    <span>KAIROS CRAEFT</span>
+    <span>KAIROS CRAEFT // 07</span>
     <span class="idx" style="color:var(--mute)">[INDEX]</span>
   </button>
 
@@ -732,6 +732,7 @@ window.addEventListener('hashchange', () => {
 // Initialize on 01 (or URL hash if present)
 const init = location.hash ? parseHash() : { idx: 0, vIdx: 0 };
 selectDemo(init.idx, init.vIdx, false);
+setMatrixOpen(!location.hash);
 </script>
 </body>
 </html>
